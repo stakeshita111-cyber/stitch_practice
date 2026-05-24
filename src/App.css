@@ -1,0 +1,16 @@
+:root {
+  color-scheme: light;
+}
+
+body {
+  background: #fff5ea;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+::selection {
+  background: rgba(249,115,22,0.25);
+  color: #9a3412;
+}
